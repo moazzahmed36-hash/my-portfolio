@@ -251,7 +251,9 @@
             border-top: 1px solid var(--border-color);
             padding: 40px 0;
         }
-    </style>
+    .cert-media{aspect-ratio:4/3;background:#fff;display:flex;align-items:center;justify-content:center;padding:12px;overflow:hidden}
+.cert-media img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+</style>
 </head>
 <body>
 
@@ -269,6 +271,7 @@
                     <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
                     <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
                     <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certificates">Certificates</a></li>
                     <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
                     <li class="nav-item"><a class="nav-link" href="https://github.com/moazzahmed36-hash" target="_blank" rel="noopener"><i class="fa-brands fa-github me-1"></i>GitHub</a></li>
                 </ul>
@@ -612,7 +615,7 @@
         <div class="container">
             <div class="section-header text-center" data-aos="fade-up">
                 <span class="section-subtitle">Academic Credentials</span>
-                <h2 class="section-title text-white">Education & Certifications</h2>
+                <h2 class="section-title text-white">Education</h2>
             </div>
             <div class="row g-4" data-aos="fade-up">
                 <div class="col-md-6">
@@ -642,23 +645,57 @@
                         <p class="small mb-0">Rigorous coursework in spoken and written business English, professional presentations, and workplace team collaboration.</p>
                     </div>
                 </div>
-                <div class="col-md-6">
-                    <div class="skill-box h-100">
-                        <div class="d-flex align-items-center gap-3 mb-3">
-                            <i class="fa-solid fa-award text-warning fs-2"></i>
-                            <div>
-                                <h5 class="fw-bold mb-0 text-white">Certificates</h5>
-                                <small>Training completed</small>
-                            </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Certificates Section -->
+    <section class="py-5" id="certificates">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-subtitle">Credentials</span>
+                <h2 class="section-title text-white">Certificates</h2>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-card d-flex flex-column h-100">
+                        <a href="./images/cert-three-dos-frontend.jpg" target="_blank" rel="noopener" class="cert-media">
+                            <img src="./images/cert-three-dos-frontend.jpg" alt="Three Dos Front-End Development Delegate certificate">
+                        </a>
+                        <div class="p-4">
+                            <h4 class="fw-bold mb-1 text-white fs-5">Front-End Development Delegate</h4>
+                            <p class="small mb-1">Three Dos Student Activity</p>
+                            <p class="small mb-0 text-primary fw-semibold">2026</p>
                         </div>
-                        <ul class="small mb-0 ps-3">
-                            <li class="mb-2">Web Design &amp; Front-End Summer Training, 120 hours &mdash; NTI (Aug 2026)</li>
-                            <li class="mb-2">Front-End Member &mdash; Three Dos student activity</li>
-                            <li>T&amp;D Member &mdash; Three Dos student activity</li>
-                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-card d-flex flex-column h-100">
+                        <a href="./images/cert-nti-itida.jpg" target="_blank" rel="noopener" class="cert-media">
+                            <img src="./images/cert-nti-itida.jpg" alt="NTI and ITIDA Web Designer certificate, 120 hours">
+                        </a>
+                        <div class="p-4">
+                            <h4 class="fw-bold mb-1 text-white fs-5">Web Designer, 120 Hours</h4>
+                            <p class="small mb-1">National Telecommunication Institute (NTI) and ITIDA</p>
+                            <p class="small mb-0 text-primary fw-semibold">09 Aug &ndash; 03 Sep 2026</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-card d-flex flex-column h-100">
+                        <a href="./images/cert-three-dos-td.jpg" target="_blank" rel="noopener" class="cert-media">
+                            <img src="./images/cert-three-dos-td.jpg" alt="Three Dos Training and Development Member certificate">
+                        </a>
+                        <div class="p-4">
+                            <h4 class="fw-bold mb-1 text-white fs-5">Training &amp; Development Member</h4>
+                            <p class="small mb-1">Three Dos Student Activity</p>
+                            <p class="small mb-0 text-primary fw-semibold">2026</p>
+                        </div>
                     </div>
                 </div>
             </div>
+            <p class="text-center small mt-4 mb-0">Click any certificate to open the full-size image.</p>
         </div>
     </section>
 
